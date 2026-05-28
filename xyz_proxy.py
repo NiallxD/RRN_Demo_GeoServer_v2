@@ -8,6 +8,7 @@ from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
 import urllib.request
 import urllib.error
 import re
+import os
 
 GS = "http://localhost:8080"
 
@@ -75,4 +76,5 @@ class Handler(BaseHTTPRequestHandler):
         pass
 
 
-ThreadingHTTPServer(("", 8090), Handler).serve_forever()
+port = int(os.environ.get("PORT", 8090))
+ThreadingHTTPServer(("", port), Handler).serve_forever()

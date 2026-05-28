@@ -7,3 +7,4 @@ healthcheckPath = "/geoserver/ows?service=wms&version=1.1.1&request=GetCapabilit
 healthcheckTimeout = 180
 restartPolicyType = "on_failure"
 restartPolicyMaxRetries = 3
+port = 8090
